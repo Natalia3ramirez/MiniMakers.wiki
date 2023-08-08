@@ -86,7 +86,7 @@ So that I can try again without needing to refill forms I entered valid data int
      
 ### View Boards
 
-* As a logged in, I want to be able to view my Boards.
+* As a logged in user, I want to be able to view my Boards.
   * When I'm on the `/users/:id/boards` page:
     * I can view all of my Boards and their Pins.
 
