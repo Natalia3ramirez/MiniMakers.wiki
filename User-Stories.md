@@ -59,14 +59,14 @@ So that I can try again without needing to refill forms I entered valid data int
   * When I'm on the `/pins/:id` page:
     * I can view the content of the Pin.
       
-### Updating Pins
+### Update Pins
 
 * As a logged in user, I want to be able to edit my Pins by clicking an Edit button associated with the Pin anywhere that Pin appears.
   * When I'm on the `/pins`, `/pins/:id`, or `/users/:id/pins` pages:
     * I can click "Edit" to make permanent changes to Pins I have posted.
       * So that I can fix any errors I make in my Pins.
 
-### Deleting Pins
+### Delete Pins
 
 * As a logged in user, I want to be able to delete my Pins by clicking a Delete button associated with the Pin anywhere that Pin appears.
   * When I'm on the `/pins`, `/pins/:id`, or `/users/:id/pins` pages:
@@ -94,14 +94,14 @@ So that I can try again without needing to refill forms I entered valid data int
   * When I'm on the `/boards/:id` page:
     * I can view the content of the Board.
       
-### Updating Boards
+### Update Boards
 
 * As a logged in user, I want to be able to edit my Boards by clicking an Edit button associated with the Board anywhere that Board appears.
   * When I'm on the `/boards`, `/boards/:id`, or `/users/:id/boards` pages:
     * I can click "Edit" to make permanent changes to Boards I have posted.
       * So that I can fix any errors I make in my Boards.
 
-### Deleting Boards
+### Delete Boards
 
 * As a logged in user, I want to be able to delete my Boards by clicking a Delete button associated with the Board anywhere that Board appears.
   * When I'm on the `/boards`, `/boards/:id`, or `/users/:id/boards` pages:
