@@ -34,10 +34,10 @@ User
 
 ### Comments
 
-Users can view all comments on a pin.
-Logged in users can create new comments on a pin.
-Logged in users can update their comments on a pin.
-Logged in user can delete their own comment on a pin.
+* Users can view all comments on a pin.
+* Logged in users can create new comments on a pin.
+* Logged in users can update their comments on a pin.
+* Logged in user can delete their own comment on a pin.
 
 
 ### Favorites
