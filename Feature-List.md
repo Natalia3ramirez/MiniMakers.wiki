@@ -22,3 +22,9 @@
 ## Search Feature
 
 Any user can search from all pins. 
+
+## Favorites
+
+Logged in users can favorite pins.
+Logged in users can view their favorited pins.
+Logged in users can unfavorite pins.
