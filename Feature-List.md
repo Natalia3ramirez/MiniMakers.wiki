@@ -8,15 +8,12 @@
 
 ## Pins 
 
-***
 
 * Logged in users can post pins.
 * Logged in users can edit, and delete their own pins.
 * All users can view pins.
 
 ## Boards
-
-***
 
 * Logged in users can create boards to organize their pins.
 * Logged in users can edit and delete their own boards.
