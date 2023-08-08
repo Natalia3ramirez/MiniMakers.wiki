@@ -18,3 +18,7 @@
 * Logged in users can create boards to organize their pins.
 * Logged in users can edit and delete their own boards.
 * Only the user can view their own board.
+
+## Search Feature
+
+Any user can search from all pins. 
