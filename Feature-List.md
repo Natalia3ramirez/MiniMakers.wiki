@@ -1,6 +1,5 @@
 ## User Authentication 
 
-***
 
 * User can sign up, log in, and log out.
 * Users have a demo user that they can test out.
